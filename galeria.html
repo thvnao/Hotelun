@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería CBTis 169</title>
+  <style>
+ body {
+    background-color: white; /* fondo blanco */
+    font-family: 'Pacifico', cursive;
+    margin: 0;
+    color: black; /* texto negro por defecto */
+}
+
+nav {
+    background-color: #b22222; /* rojo fuerte */
+    border-bottom: 2px solid black; /* borde negro */
+    border-top: 2px solid black
+}
+nav ul {
+    font-family: Arial, Helvetica, sans-serif;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+nav ul li a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: white; /* enlaces en blanco para contraste */
+    transition: background 0.3s;
+}
+nav ul li a:hover {
+    background-color: #8b1a1a; /* rojo más oscuro en hover */
+}
+.titulo {
+    font-size: 3em;
+    color: #000000; /* texto negro */
+    text-align: center;
+    margin: 20px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px; /* espacio entre logo y texto */
+}
+
+.titulo img {
+    height: 60px; /* ajusta tamaño del logo */
+    width: auto;  /* mantiene proporción */
+}
+
+    /* Sección de galería */
+    .galeria {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .galeria h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .galeria-grid img {
+      width: 100%;
+      height: 200px; /* altura uniforme */
+      object-fit: cover; /* recorte elegante */
+      border-radius: 8px;
+      border: 1px solid black;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .galeria-grid img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal img {
+      max-width: 80%;
+      max-height: 80%;
+      border-radius: 8px;
+      border: 3px solid white;
+    }
+
+    .modal:target {
+      display: flex;
+    }
+
+    footer {
+      background: white;
+      color: black;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      border-top: 2px solid black;
+    }
+
+    footer a {
+      color: red;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+   <div class="titulo">
+    <img src="/logocbtis.png" alt="Logo CBTis 169">
+    <span>CBTis 169</span>
+</div>
+
+    <nav>
+        <ul>
+            <li><a href="/galeria.html">Galería</a></li>
+            <li><a href="#aprende">Aprende</a></li>
+            <li><a href="#historia">Historia</a></li>
+        </ul>
+    </nav>
+
+  <!-- Galería -->
+  <section class="galeria">
+    <h2>Galería CBTis 169</h2>
+    <div class="galeria-grid">
+      <a href="fotocbtis1.jpg"><img src="fotocbtis1.jpg" alt="Foto CBTis 1"></a>
+      <a href="fotocbtis2.jpg"><img src="fotocbtis2.jpg" alt="Foto CBTis 2"></a>
+      <a href="fotocbtis3.jpg"><img src="fotocbtis3.jpg" alt="Foto CBTis 3"></a>
+      <a href="fotocbtis4.jpg"><img src="fotocbtis4.jpg" alt="Foto CBTis 4"></a>
+      <a href="fotocbtis5.jpg"><img src="fotocbtis5.jpg" alt="Foto CBTis 5"></a>
+    </div>
+  </section>
+
+  <!-- Modales -->
+  <div id="img1" class="modal">
+    <a href="#"><img src="fotocbtis1.png" alt=""></a>
+  </div>
+  <div id="img2" class="modal">
+    <a href="#"><img src="fotocbtis2.png" alt=""></a>
+  </div>
+  <div id="img3" class="modal">
+    <a href="#"><img src="fotocbtis3.png" alt=""></a>
+  </div>
+  <div id="img4" class="modal">
+    <a href="#"><img src="fotocbtis4.png" alt=""></a>
+  </div>
+  <div id="img5" class="modal">
+    <a href="#"><img src="fotocbtis5.png" alt=""></a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 CBTis 169 - Todos los derechos reservados</p>
+    <a href="/pagcbtis.html">Volver al inicio</a>
+  </footer>
+
+</body>
+</html>

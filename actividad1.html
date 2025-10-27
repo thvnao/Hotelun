@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 1</title>
+    <style>
+        body {
+            text-align: center;
+            background-color: rgb(179, 114, 240);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- NAVBAR --- */
+        nav {
+            background-color: rgb(90, 32, 138);
+            padding: 15px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgb(175, 209, 26);
+            font-weight: bold;
+            font-size: 18px;
+            padding: 10px 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: rgb(90, 32, 138);
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+        }
+
+        /* --- CONTENEDOR PRINCIPAL --- */
+        .container {
+            border: 3px black solid;
+            border-radius: 15px;
+            display: inline-block;
+            padding: 20px;
+            background-color: rgb(255, 255, 255);
+            margin-top: 40px;
+            width: 500px;
+        }
+
+        .titulo {
+            font-weight: bold;
+            font-size: 20px;
+            text-align: left;
+            border-bottom: 3px solid black;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .alumno {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid black;
+            padding: 8px 0;
+            font-size: 17px;
+        }
+
+        .alumno:last-child {
+            border-bottom: none;
+        }
+
+        /* --- COLORES --- */
+        .container2 {
+            display: inline;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .color {
+            width: 80px;
+            height: 80px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        .color1 { background-color: red; }
+        .color2 { background-color: blue; }
+        .color3 { background-color: purple; }
+        .color4 { background-color: green; }
+        .color5 { background-color: black; }
+
+        /* --- TÍTULOS --- */
+        h1 {
+            color: rgb(185, 183, 18);
+            margin-top: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+<body>
+    <h1>Actividad 1</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Visítanos</a></li>
+            <li><a href="#">Acerca de</a></li>
+            <li><a href="#">Tareas</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="titulo">
+            <span>Número Alumno</span>
+            <span>Nombre</span>
+        </div>
+        <div class="alumno">
+            <span>1</span>
+            <span>Sayra Deyanira de Paz Monroy</span>
+        </div>
+        <div class="alumno">
+            <span>2</span>
+            <span>Regina Cristely Pascacio Rodríguez</span>
+        </div>
+        <div class="alumno">
+            <span>3</span>
+            <span>Naomi Guadalupe Reyes Reyes</span>
+        </div>
+        <div class="alumno">
+            <span>4</span>
+            <span>Aldo Fabricio López García</span>
+        </div>
+        <div class="alumno">
+            <span>5</span>
+            <span>Alan Dilan Santana Utrilla</span>
+        </div>
+    </div>
+
+    <div class="container2">
+        <div class="color color1"></div>
+        <div class="color color2"></div>
+        <div class="color color3"></div>
+        <div class="color color4"></div>
+        <div class="color color5"></div>
+    </div>
+        <footer>
+        <h5>Lunes 6 de Octubre, 2025</h5>
+    </footer>
+
+</body>
+</html>

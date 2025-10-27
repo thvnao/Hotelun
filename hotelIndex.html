@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tung Tung Hotelun</title>
+    <style>
+        body {
+            background-color: lightsalmon;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        /* --- LOGO --- */
+        .logo {
+            margin-top: 20px;
+            text-align: left;
+            border-radius: 50px;
+        }
+
+        .logo img {
+            width: 125px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        }
+
+        /* --- NAVBAR --- */
+        nav {
+            background-color: rgb(219, 123, 33);
+            padding: 15px 0;
+            margin-top: 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+            font-size: 18px;
+            padding: 10px 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: rgb(0, 0, 0);
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+        }
+/* --- CARRUSEL --- */
+.carousel-container {
+    width: 80%;
+    margin: 40px auto;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    background-color: white;
+}
+
+.carousel {
+    display: flex;
+    transition: transform 1s ease-in-out;
+}
+
+.carousel img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+</style>
+</head>
+<body>
+    <div class="logo">
+        <img src="jose.jpg" alt="Tung Tung Hotel Logo">
+    </div>
+
+    <h1>Welcome to Tung Tung Sahur Hotel</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Photos</a></li>
+            <li><a href="#">Prizing</a></li>
+            <li><a href="#">About Us</a></li>
+        </ul>
+    </nav>
+    <!-- GALERÍA DE IMÁGENES EN CARRUSEL -->
+<div class="carousel-container">
+    <div class="carousel" id="carousel">
+        <img src="hotel1.webp" alt="Hotel view 1">
+        <img src="hotel2.webp" alt="Hotel view 2">
+        <img src="hotel3.webp" alt="Hotel view 3">
+        <img src="hotel4.webp" alt="Hotel view 4">
+        <img src="hotel1.webp" alt="Hotel view 1">
+        <img src="hotel2.webp" alt="Hotel view 2">
+        <img src="hotel3.webp" alt="Hotel view 3">
+        <img src="hotel4.webp" alt="Hotel view 4">
+    </div>
+</div>
+<!-- DESCRIPCIÓN DEL HOTEL -->
+<section class="description">
+    <h2>About Tung Tung Hotelun</h2>
+    <p>
+        Tung Tung Hotelun es un espacio acogedor donde la comodidad y el estilo se unen para brindarte una experiencia única. 
+        Contamos con habitaciones modernas, servicio excepcional y una atmósfera cálida inspirada en la hospitalidad tradicional.  
+        Ya sea para descansar, disfrutar en pareja o vivir unas vacaciones inolvidables, nuestro equipo está listo para hacerte sentir como en casa.
+    </p>
+</section>
+<!-- INFORMACIÓN DEL HOTEL - FOOTER -->
+<footer>
+    <p><strong>📍 Dirección:</strong> Av. Principal 456, Ciudad Sol, México</p>
+    <p><strong>📞 Teléfono:</strong> +52 55 1234 5678</p>
+    <p><strong>✉️ Correo:</strong> contacto@tungtunghotelun.com</p>
+    <p>&copy; 2025 Tung Tung Hotelun. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+const carousel = document.getElementById('carousel');
+const images = document.querySelectorAll('#carousel img');
+
+let index = 0;
+
+// Duplicamos la primera imagen al final para que el bucle sea suave
+const firstClone = images[0].cloneNode(true);
+carousel.appendChild(firstClone);
+
+const totalImages = document.querySelectorAll('#carousel img').length;
+
+function moveCarousel() {
+    index++;
+    carousel.style.transition = "transform 1s ease-in-out";
+    carousel.style.transform = `translateX(${-index * 100}%)`;
+
+    // Cuando llega al final (última imagen clonada)
+    if (index === totalImages - 1) {
+        setTimeout(() => {
+            carousel.style.transition = "none";
+            carousel.style.transform = "translateX(0)";
+            index = 0;
+        }, 1000); // tiempo igual al de la transición
+    }
+}
+
+setInterval(moveCarousel, 3000);
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+/* Estilo del logo centrado */
+.logo {
+    display: block;
+    margin: 75px auto 30px auto; /* Centrado horizontal */
+}
+
+/* Estilo general del body */
+body {
+    background-color: rgb(5, 149, 36);
+    font-family: 'Poppins', sans-serif;
+    text-align: center; /* Centrar contenido inline como el <a> */
+}
+
+/* Estilo del botón */
+.boton a {
+    font-family: 'Poppins', sans-serif;
+    background-color: whitesmoke;
+    padding: 15px 30px;
+    text-decoration: none;
+    color: black;
+    border-radius: 25px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 30px;
+}
+
+/* Efecto hover */
+.boton a:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.05);
+}
+/* Cuadro circular de integrantes */
+.integrantes {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 220px;
+    height: 220px;
+    background-color: white;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.integrantes h3 {
+    margin: 0 0 10px 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.integrantes ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.integrantes li {
+    margin: 2px 0;
+    color: #555;
+}
+.integrantes:hover{
+    transform: scale(1.05);
+}

@@ -1,0 +1,52 @@
+body {
+    background-color: #38b8b1; /* verde esmeralda */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.game-container {
+    text-align: center;
+    background-color: #ffffff; /* blanco para contraste */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(76, 175, 80, 0.5); /* sombra verde suave */
+}
+
+canvas {
+    background-color: #ffffff;
+    border: 4px solid #4CAF50; /* verde fuerte */
+    border-radius: 10px;
+    display: block;
+    margin: 10px auto;
+}
+
+h1 {
+    color: #4CAF50; /* título verde */
+    margin: 0 0 10px 0;
+}
+
+.score-container {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: black; /* texto blanco */
+}
+
+#score {
+    color: #4CAF50; 
+}
+
+#highscore {
+    color: #FFD700; /* dorado para highscore */
+}
+
+
+.instructions {
+    font-size: 14px;
+    color: #333;
+    margin-top: 10px;
+}
